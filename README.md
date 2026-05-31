@@ -6,6 +6,16 @@ A premium, production-grade bilingual (Arabic/English) GUI deployment manager bu
 
 ---
 
+## 💾 Download Standalone Executable (تحميل البرنامج التنفيذي)
+
+You can download the compiled standalone executable for Windows directly without needing Python installed:
+* **🚀 [Download upload_project.exe](https://github.com/omom04922-spec/-Smart-SSH-SFTP-Deployer-Pro/raw/main/dist/upload_project.exe)**
+
+يمكنك تحميل النسخة التنفيذية الجاهزة والمستقلة لنظام التشغيل Windows مباشرة دون الحاجة لتثبيت بايثون:
+* **🚀 [تحميل upload_project.exe](https://github.com/omom04922-spec/-Smart-SSH-SFTP-Deployer-Pro/raw/main/dist/upload_project.exe)**
+
+---
+
 ## ✨ Features (المميزات)
 
 * **Bilingual UI (واجهة ثنائية اللغة)**: Full real-time switching between Arabic (RTL) and English (LTR) dynamically.
